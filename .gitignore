@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+clinrec_table.csv
+clinrec_with_algorithms*.json
+clinrec_with_algorithms*.jsonl
